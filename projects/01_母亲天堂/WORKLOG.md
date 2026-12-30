@@ -12,3 +12,4 @@
 - `[2026-12-31 05:20][WIN/Antigravity]` 搭建双机双 AI 异步 Git 协作底座（`.gitignore`、`scripts/sync_media.py`、`AGENTS.md` 第五节），落盘 `media_manifest.json` 与 `handoff/TO_MAC_EDIT.md`，正式派单至 Mac 端 Codex 生成 720P 第一版剪映草稿（暂不升 1080P）。
 - `[2026-12-31 05:49][MAC/Codex]` EDIT-01-V1 已在剪映打开《最后一口甜》720P 草稿，G01–G05 SHA256 通过，跳过 G06，1.0× 正片 180 秒 + 黑屏 3.5 秒，已补门铃、静音 3.8 秒并对齐 21 句字幕，待选配乐及核对 G04 口型，详见 [剪辑回执](handoff/FROM_MAC_EDIT.md)。
 - `[2026-12-31 06:05][MAC/Codex]` EDIT-01-V2 保留 V1，新增 50% 不透明度右上角「AI生成」，已将原创配乐《留给你的甜》分六段混入剪映并保留 3.8 秒静音，183.5 秒试映版待试听，见[剪辑回执](handoff/FROM_MAC_EDIT.md)。
+- `[2026-12-31 06:28][MAC/Codex]` EDIT-01-V3 已打开核验《最后一口甜》A 原创加强、B 雪夜悬念、C 大提琴独白三份剪映草稿，首帧起乐，保留 3.8 秒全静音及 183.5 秒原速时间线，待对听选版及核实曲目使用范围，见[剪辑回执](handoff/FROM_MAC_EDIT.md)。
