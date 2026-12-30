@@ -1,0 +1,13 @@
+interface:
+  display_name: Shotlist Builder 正向版
+  short_description: 把剧本或分镜转成以画面、动作和声音为主的正向视频提示词。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+  default_prompt: 使用 $shotlist-builder-positive，把我给的分镜写成可直接生成的视频提示词。保留指定对白、镜号、时长、机位和表演，把拍摄要求写成具体可见和可听的结果。
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

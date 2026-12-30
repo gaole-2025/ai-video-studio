@@ -1,0 +1,257 @@
+{
+  "schema_version": "1.0",
+  "project_name": "01_母亲天堂",
+  "final_title_working": "最后一口甜",
+  "updated_at": "2026-12-31T05:20:00+08:00",
+  "updated_by": "WIN/Antigravity",
+  "libtv_workspace_id": "26197114",
+  "libtv_project_uuid": "7522715a8bf047e2b267067898a13300",
+  "video_model": "HappyWan-Prime",
+  "resolution": "720P",
+  "aspect_ratio": "16:9",
+  "native_audio": true,
+  "final_cut_order": [
+    "G01",
+    "G02",
+    "G03",
+    "G04",
+    "G05"
+  ],
+  "dropped_clips": [
+    "G06"
+  ],
+  "end_card": {
+    "type": "black_screen_minimal_text",
+    "duration_sec": 3.5,
+    "lines": [
+      "她总说自己不爱吃甜，",
+      "其实是把这辈子所有的甜，都留给了你。"
+    ]
+  },
+  "videos": [
+    {
+      "id": "G01",
+      "order": 1,
+      "status": "active",
+      "label": "雪夜刮奶油起冲突→冻红手护盒→母亲住院老周首次松防",
+      "local_path": "05_samples/G01-雪夜刮奶油起冲突-720P小样.mp4",
+      "node_key": "49f5ac86-c61a-45b6-8734-56bd54e2d2c9",
+      "duration_sec": 32.042,
+      "width": 1280,
+      "height": 720,
+      "bytes": 27619712,
+      "sha256": "0e5214e43cbefcebcc12bbf14a94818e1ceec566ece30e56232efc9af2719c78",
+      "url": "https://libtv-res.liblib.art/sd-gen-save-img/genius_playground/video/0062ca37005d429b85c4d6bf0e52c4ce/0e5214e43cbefcebcc12bbf14a94818e1ceec566ece30e56232efc9af2719c78.mp4"
+    },
+    {
+      "id": "G02",
+      "order": 2,
+      "status": "active",
+      "label": "真相泣诉母亲省惯了→老周咬腮眼红→扣盒鞠躬转身→画外喊停",
+      "local_path": "05_samples/G02-真相泣诉扣盒喊停-720P.mp4",
+      "node_key": "9f4cab24-720c-4b71-a254-f4534c927b81",
+      "duration_sec": 36.042,
+      "width": 1280,
+      "height": 720,
+      "bytes": 31218404,
+      "sha256": "bda8b1f0df31b5cfa47a4d8ead535500b790a8b996ea2005e349d7a877255c60",
+      "url": "https://libtv-res.liblib.art/sd-gen-save-img/genius_playground/video/0062ca37005d429b85c4d6bf0e52c4ce/bda8b1f0df31b5cfa47a4d8ead535500b790a8b996ea2005e349d7a877255c60.mp4"
+    },
+    {
+      "id": "G03",
+      "order": 3,
+      "status": "active",
+      "label": "烤塌纯鸡蛋糕买一送二→只剩8元急拒→含泪记账→推门入夜雪灿笑挥别",
+      "local_path": "05_samples/G03-买一送二红袋记账-720P.mp4",
+      "node_key": "e6d365af-32ab-42e2-b094-416be641ee7d",
+      "duration_sec": 38.042,
+      "width": 1280,
+      "height": 720,
+      "bytes": 33952062,
+      "sha256": "f8adf69f56c9db55ab7105681301b725ae00d26974a9dc91c697326a66c3a3af",
+      "url": "https://libtv-res.liblib.art/sd-gen-save-img/genius_playground/video/0062ca37005d429b85c4d6bf0e52c4ce/f8adf69f56c9db55ab7105681301b725ae00d26974a9dc91c697326a66c3a3af.mp4"
+    },
+    {
+      "id": "G04",
+      "order": 4,
+      "status": "active",
+      "label": "三日后黑衣孝纱还20元→瓷盘热蛋糕邀功→1秒灿笑石化→咬牙滚泪",
+      "local_path": "05_samples/G04-三日后黑孝纱一秒石化-720P.mp4",
+      "node_key": "5a450d33-a4c5-441e-8416-c215ee743650",
+      "duration_sec": 38.042,
+      "width": 1280,
+      "height": 720,
+      "bytes": 30353162,
+      "sha256": "242548b357739b4da9220642a40c5244dfcbd4c9e7597bc2068fe854a26a561d",
+      "url": "https://libtv-res.liblib.art/sd-gen-save-img/genius_playground/video/0062ca37005d429b85c4d6bf0e52c4ce/242548b357739b4da9220642a40c5244dfcbd4c9e7597bc2068fe854a26a561d.mp4"
+    },
+    {
+      "id": "G05",
+      "order": 5,
+      "status": "active",
+      "label": "掰吃热蛋糕强笑→弯腰黑孝纱甜苦哭溃→老周背脸抹泪装袋推钱→13字手写纸条泪落→折帕攥掌心",
+      "local_path": "05_samples/G05-甜苦哭溃与13字纸条-720P.mp4",
+      "node_key": "661ece64-9579-4f42-aea7-6ddaa9595cdf",
+      "duration_sec": 37.042,
+      "width": 1280,
+      "height": 720,
+      "bytes": 31343328,
+      "sha256": "066aef4d30b8d72ecf67c0fc7daa3cf1c833eb47fcc3d094b865ce4f3eaf7254",
+      "url": "https://libtv-res.liblib.art/sd-gen-save-img/genius_playground/video/0062ca37005d429b85c4d6bf0e52c4ce/066aef4d30b8d72ecf67c0fc7daa3cf1c833eb47fcc3d094b865ce4f3eaf7254.mp4"
+    },
+    {
+      "id": "G06",
+      "order": 6,
+      "status": "dropped",
+      "reason": "跨片生硬缝合强行升华且人数穿帮，用户已拍板废弃，剪映严禁导入",
+      "local_path": "05_samples/G06-推门晴光母亲天堂定格-720P.mp4",
+      "node_key": "9c6369cb-5b6b-4a45-a688-b20edfe8140d",
+      "duration_sec": 35.042,
+      "width": 1280,
+      "height": 720,
+      "bytes": 30993502,
+      "sha256": "d6ae0fef93e22705147f0331c254f4c1cd21cdb57b9805effa44c0faa025bec5",
+      "url": "https://libtv-res.liblib.art/sd-gen-save-img/genius_playground/video/0062ca37005d429b85c4d6bf0e52c4ce/d6ae0fef93e22705147f0331c254f4c1cd21cdb57b9805effa44c0faa025bec5.mp4"
+    }
+  ],
+  "images": [
+    {
+      "id": "C01",
+      "status": "active",
+      "local_path": "05_assets/locked/C01-林小满-雪夜款.png",
+      "node_key": "1f8ebe8f-952a-4f3e-8a43-05d4572a5122",
+      "bytes": 3105864,
+      "sha256": "0f08a7b871dbdafb47c133f3edc370bbf3ccf00eed695ab069dd69604f1deb75",
+      "url": "https://libtv-res.liblib.art/sd-gen-save-img/genius_playground/image/0062ca37005d429b85c4d6bf0e52c4ce/1119107849_4fdbf16ece974390a2cbf630a5aa7f35.png"
+    },
+    {
+      "id": "C01B",
+      "status": "active",
+      "local_path": "05_assets/locked/C01B-林小满-三日后黑衣孝纱款.png",
+      "node_key": "f57cc84f-2d62-48b2-bb9d-94b8a7a6e06f",
+      "bytes": 5242161,
+      "sha256": "68fd482b25f98963a5985c1e3fb05f6326092c51773fde3b7c32a3f1666ebfee",
+      "url": "https://libtv-res.liblib.art/sd-gen-save-img/genius_playground/image/0062ca37005d429b85c4d6bf0e52c4ce/1120105325_f0be6bfedc154a1c9869501f4b6adac8.png"
+    },
+    {
+      "id": "C02",
+      "status": "active",
+      "local_path": "05_assets/locked/C02-老周.png",
+      "node_key": "c0ac0077-faf9-4bb7-83df-e68503c7bde0",
+      "bytes": 3315641,
+      "sha256": "d1a7a98448e92976708017ce7766dd487f90e396ffab5e85e7140d918e4dc66b",
+      "url": "https://libtv-res.liblib.art/sd-gen-save-img/genius_playground/image/0062ca37005d429b85c4d6bf0e52c4ce/1119110518_fb61760d736f4d49835b353da30a9b1f.png"
+    },
+    {
+      "id": "S01A",
+      "status": "active",
+      "local_path": "05_assets/locked/S01A-雪夜老糕点铺主空景.png",
+      "node_key": "6a56edac-c7a2-4c19-8701-a221e334301d",
+      "bytes": 3054776,
+      "sha256": "b512dc1b2dadbbed42bd83c309bd7a9f9b89fb44f3b929603ba98bee9cce04ad",
+      "url": "https://libtv-res.liblib.art/sd-gen-save-img/genius_playground/image/0062ca37005d429b85c4d6bf0e52c4ce/1119110566_b99544a6d06d4758b9fc399448b352fe.png"
+    },
+    {
+      "id": "S01B",
+      "status": "active",
+      "local_path": "05_assets/locked/S01B-雪夜老糕点铺反打空景.png",
+      "node_key": "947d19f7-ad96-498f-b345-661eaabbf549",
+      "bytes": 3056450,
+      "sha256": "d8a9f3277681603294d5d72157a611a7868f49f87df868a07ebf00251d2eabdd",
+      "url": "https://libtv-res.liblib.art/sd-gen-save-img/genius_playground/image/0062ca37005d429b85c4d6bf0e52c4ce/1119120755_7c54dfd99d0649f3bff8fe99dc3a4c47.png"
+    },
+    {
+      "id": "S01C",
+      "status": "active",
+      "local_path": "05_assets/locked/S01C-三日后冬晨老糕点铺主空景.png",
+      "node_key": "c8399c1d-4a5a-4171-ba47-7515c6f4619c",
+      "bytes": 5573995,
+      "sha256": "00125769a1f02af025203a0cb0f487c02c9156a899ce4f966ed0c272945bf96f",
+      "url": "https://libtv-res.liblib.art/sd-gen-save-img/genius_playground/image/0062ca37005d429b85c4d6bf0e52c4ce/1120105384_b261fd2bdff3423d9dbdbd71bd57854f.png"
+    },
+    {
+      "id": "S01D",
+      "status": "active",
+      "local_path": "05_assets/locked/S01D-三日后冬晨老糕点铺反打空景.png",
+      "node_key": "975098b3-d895-4815-8468-fac8ab929812",
+      "bytes": 5602541,
+      "sha256": "e7736340e319c3cd1352847700f5a8b11bebecc7ba8c57d02e4d74319d11bde3",
+      "url": "https://libtv-res.liblib.art/sd-gen-save-img/genius_playground/image/0062ca37005d429b85c4d6bf0e52c4ce/1120105431_7f0c9d05dcee4bd19d3df58d626b09df.png"
+    },
+    {
+      "id": "P01",
+      "status": "active",
+      "local_path": "05_assets/locked/P01-刮奶油蛋糕盒与8元零钱组合图.png",
+      "node_key": "4f4b7fd1-b86c-4073-9530-1ddc4ca35ef7",
+      "bytes": 2797553,
+      "sha256": "b23dea97d126ca6f97008d9cbb9057a3f6c13491e782d479cdf4d7dcab0bef1b",
+      "url": "https://libtv-res.liblib.art/sd-gen-save-img/genius_playground/image/0062ca37005d429b85c4d6bf0e52c4ce/1119110589_893934d53b3b4ba6b95643b8b965abdb.png"
+    },
+    {
+      "id": "P02",
+      "status": "active",
+      "local_path": "05_assets/locked/P02-烤塌纯鸡蛋糕与红塑料袋.png",
+      "node_key": "cc225a31-5be1-4d62-9d4b-46635970d32d",
+      "bytes": 2751114,
+      "sha256": "05cf9155cf55173c4465391f22d1cf046a62b99bfbb6c28dbee483e23d3aace6",
+      "url": "https://libtv-res.liblib.art/sd-gen-save-img/genius_playground/image/0062ca37005d429b85c4d6bf0e52c4ce/1120107407_384af840818d494ab7dc891fce1bbd4e.png"
+    },
+    {
+      "id": "P03",
+      "status": "active",
+      "local_path": "05_assets/locked/P03-浅白瓷盘冒白气热鸡蛋糕与牛皮纸袋.png",
+      "node_key": "4b2de453-86ab-408e-852f-e3d24fb2dfd4",
+      "bytes": 2324177,
+      "sha256": "945e1df5eeaddc4af6e27209a17c7e9093ee637758b8163dafd61bf1b0061f8b",
+      "url": "https://libtv-res.liblib.art/sd-gen-save-img/genius_playground/image/0062ca37005d429b85c4d6bf0e52c4ce/1120107471_27bd8edc815e4e1bbe378e6212fde450.png"
+    },
+    {
+      "id": "P04B",
+      "status": "active",
+      "local_path": "05_assets/locked/P04B-旧蓝碎花手帕与20元背面零钱.png",
+      "node_key": "ebc7d17c-2829-4eb9-a601-6f9768b849f4",
+      "bytes": 2927292,
+      "sha256": "cd05f169ba576559e1c8a04827225c99fe605d4a80f2df6632c52cec93b565a7",
+      "url": "https://libtv-res.liblib.art/sd-gen-save-img/genius_playground/image/0062ca37005d429b85c4d6bf0e52c4ce/1120139928_e1ef56d5f5094da4b1e93945704286b0.png"
+    },
+    {
+      "id": "P05",
+      "status": "active",
+      "local_path": "05_assets/locked/P05-母亲手写13字泛黄旧方格纸条.png",
+      "node_key": "9489fa1d-6973-4e83-bfe6-de680d883ab5",
+      "bytes": 2514245,
+      "sha256": "cc4cb2976bdd17b3793b1a250d6126a610d33ae7d6d9346520a6a2115c318d55",
+      "url": "https://libtv-res.liblib.art/sd-gen-save-img/genius_playground/image/0062ca37005d429b85c4d6bf0e52c4ce/1120107515_28def143351f4469b86e49e613a138cd.png"
+    },
+    {
+      "id": "C03",
+      "status": "archived_unused",
+      "reason": "原属 G06 废弃段，正片不使用",
+      "local_path": "05_assets/locked/C03-年轻母亲.png",
+      "node_key": "d7c700f0-a705-47aa-be30-7a7d5c15389d",
+      "bytes": 3252225,
+      "sha256": "371f1c428297fbb179b673c3ae16cd38eaeb63291058736fa53b9381ade0aaf2",
+      "url": "https://libtv-res.liblib.art/sd-gen-save-img/genius_playground/image/0062ca37005d429b85c4d6bf0e52c4ce/1120105439_076747c00f9e4ee79dafabf0ca15435d.png"
+    },
+    {
+      "id": "C04",
+      "status": "archived_unused",
+      "reason": "原属 G06 废弃段，正片不使用",
+      "local_path": "05_assets/locked/C04-年轻外婆.png",
+      "node_key": "b91d1bbf-88a1-41a6-b28c-b191beca595a",
+      "bytes": 3275650,
+      "sha256": "3d5775c2c6c30877a7b092a7cef64e9881bae501d2a153200046c8c8f6fa302a",
+      "url": "https://libtv-res.liblib.art/sd-gen-save-img/genius_playground/image/0062ca37005d429b85c4d6bf0e52c4ce/1120105441_bb72080d059840c8ac4193b418f7cf83.png"
+    },
+    {
+      "id": "S02",
+      "status": "archived_unused",
+      "reason": "原属 G06 废弃段，正片不使用",
+      "local_path": "05_assets/locked/S02-雪后清晨暖金老巷石阶空景.png",
+      "node_key": "6199b4f0-d6b5-443a-874b-5c15aa6229e5",
+      "bytes": 3645311,
+      "sha256": "a263ff4964a42e79cd50115378869689d9078175191627effe879b5a1ce29be5",
+      "url": "https://libtv-res.liblib.art/sd-gen-save-img/genius_playground/image/0062ca37005d429b85c4d6bf0e52c4ce/1120107366_4db187a58bbf4e57b27e9e3cb8de269d.png"
+    }
+  ]
+}

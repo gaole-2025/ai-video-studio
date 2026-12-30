@@ -1,0 +1,41 @@
+# ==============================================================================
+# AI 短视频制片工作台｜双机协同（Windows Antigravity ⇄ Git ⇄ Mac Codex）忽略规则
+# 原则：Git 仅托管轻量化纯文本（规则、检查单、知识库、剧本、分镜、日志、交接单、media_manifest.json），
+#       所有大体积音视频与原始参考图均通过 media_manifest.json + scripts/sync_media.py 跨端按需拉取，
+#       确保仓库永远轻快、永不触发 GitHub 100MB / LFS 限制。
+# ==============================================================================
+
+# 大体积音视频与归档包
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.webm
+*.wav
+*.mp3
+*.m4a
+*.aac
+*.flac
+*.zip
+*.tar.gz
+
+# 原始对标视频 & 本地大体积生成素材目录（由 media_manifest.json 同步管理）
+projects/*/00_raw_videos/
+projects/*/05_assets/
+projects/*/05_samples/
+projects/*/07_happywan_assets/
+
+# 本机工具绑定与凭据（严禁入库防泄露）
+**/.libtv/
+credentials.json
+.env
+.env.*
+
+# 操作系统与临时缓存
+.DS_Store
+Thumbs.db
+desktop.ini
+__pycache__/
+*.pyc
+*.tmp
+*.log

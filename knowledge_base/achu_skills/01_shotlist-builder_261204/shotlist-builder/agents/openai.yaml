@@ -1,0 +1,13 @@
+interface:
+  display_name: shotlist builder
+  short_description: 将既有剧本细化成分镜提示词，强化情绪强度、语气与动作连续性。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+  default_prompt: 使用 $shotlist-builder，将我给出的大纲、对白和动作细化成完整分镜视频提示词，保留剧情、逐镜结构与音频规则，强化可读情绪和表演推进。
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
