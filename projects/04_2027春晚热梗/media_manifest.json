@@ -1,0 +1,260 @@
+{
+    "schema_version":  "1.0",
+    "project_name":  "04_2027春晚热梗",
+    "final_title_working":  "2027羊年春日相声：豆包别帮了",
+    "updated_at":  "2026-12-31T20:30:00+08:00",
+    "updated_by":  "WIN/Antigravity",
+    "libtv_workspace_id":  "26589772",
+    "libtv_project_uuid":  "8b41751cbf344267b4dac5f1d7ba9c22",
+    "video_model":  "MAGI-2.5",
+    "resolution":  "1080P",
+    "aspect_ratio":  "16:9",
+    "native_audio":  true,
+    "final_cut_order":  [
+                            "G01",
+                            "G02",
+                            "G03",
+                            "G04",
+                            "G05",
+                            "G06",
+                            "G07",
+                            "G08"
+                        ],
+    "dropped_clips":  [
+                          "G01_v1_old"
+                      ],
+    "total_active_raw_duration_sec":  190.08,
+    "end_card":  {
+                     "type":  "smpte_color_bars_power_cut",
+                     "total_duration_sec":  2.8,
+                     "prelude_music_sec":  1,
+                     "power_cut_sfx_sec":  0.3,
+                     "color_bars_sec":  1.5,
+                     "beep_hz":  1000,
+                     "center_text":  "【拔网线了 · 睡觉】"
+                 },
+    "videos":  [
+                   {
+                       "id":  "G01",
+                       "order":  1,
+                       "status":  "active",
+                       "label":  "开场物理小帽（语音唤醒修正v2版）：按头压卷毛→跑右抱红木凳踩高→拍臂喊豆包触发蓝灯抢答→吐槽连网→拍胸靠谱",
+                       "local_path":  "05_samples/G01-Exact-AudioRef-v2-MAGI2.5-24s.mp4",
+                       "node_key":  "f7a0f2da-8e01-4d1a-bd67-1fcd01d1ef83",
+                       "duration_sec":  24.08,
+                       "width":  1920,
+                       "height":  1080,
+                       "bytes":  19718090,
+                       "sha256":  "cb93d3fcd9fb87534f2615c3b0ace87b319108a281e6a47f57fdf7f187b471be",
+                       "url":  "https://libtv-res.liblib.art/sd-gen-save-img/genius_playground/video/0062ca37005d429b85c4d6bf0e52c4ce/cb93d3fcd9fb87534f2615c3b0ace87b319108a281e6a47f57fdf7f187b471be.mp4"
+                   },
+                   {
+                       "id":  "G02",
+                       "order":  2,
+                       "status":  "active",
+                       "label":  "大包袱①前半《挑肉香》：鬼马调侃→比接听手势聊炖羊汤→双耳竖起试探→捂肚干咳眨眼→扭头夸奶油卷毛肥嫩不柴→石化",
+                       "local_path":  "05_samples/G02-MAGI2.5-24s.mp4",
+                       "node_key":  "4ea2c03d-3703-462f-a8e8-17d6abc4c584",
+                       "duration_sec":  24.08,
+                       "width":  1920,
+                       "height":  1080,
+                       "bytes":  17210500,
+                       "sha256":  "94d1bc547451bd43799d5a011a1254fa4934f09af1b8558b574f4c76f2a10f50",
+                       "url":  "https://libtv-res.liblib.art/sd-gen-save-img/genius_playground/video/0062ca37005d429b85c4d6bf0e52c4ce/94d1bc547451bd43799d5a011a1254fa4934f09af1b8558b574f4c76f2a10f50.mp4"
+                   },
+                   {
+                       "id":  "G03",
+                       "order":  3,
+                       "status":  "active",
+                       "label":  "大包袱①后半《厨房脑补+炸毛爆笑》：除夕旧厨房白发大爷掀热汤锅+墙角抱卷毛发抖→凳上跳起高八度现杀搭档→拍额赔笑→满场大笑",
+                       "local_path":  "05_samples/G03-MAGI2.5-17s.mp4",
+                       "node_key":  "dc867a0d-8efe-47b9-a10b-d2c32977b343",
+                       "duration_sec":  17.04,
+                       "width":  1920,
+                       "height":  1080,
+                       "bytes":  16311209,
+                       "sha256":  "debc4f301df97ccab4778f74cf3456e9e419274daa43f91a4fee5ed3d1eb48dc",
+                       "url":  "https://libtv-res.liblib.art/sd-gen-save-img/genius_playground/video/0062ca37005d429b85c4d6bf0e52c4ce/debc4f301df97ccab4778f74cf3456e9e419274daa43f91a4fee5ed3d1eb48dc.mp4"
+                   },
+                   {
+                       "id":  "G04",
+                       "order":  4,
+                       "status":  "active",
+                       "label":  "大包袱②前半《破墙赔三千》：夸口从不坑人→眼镜男弹起破墙讨三千→蓝灯哎我在呢→趴桌狂喜吃瓜→全家机票退改扣40%控诉→倒吸凉气追问",
+                       "local_path":  "05_samples/G04-MAGI2.5-24s.mp4",
+                       "node_key":  "8a9f3de9-cadc-4d16-8c2f-55971e29cee5",
+                       "duration_sec":  24.08,
+                       "width":  1920,
+                       "height":  1080,
+                       "bytes":  19427056,
+                       "sha256":  "a1695329a2cdedb60e59d71c2a8d60d1053035294ef995370c43fc8968bba37e",
+                       "url":  "https://libtv-res.liblib.art/sd-gen-save-img/genius_playground/video/0062ca37005d429b85c4d6bf0e52c4ce/a1695329a2cdedb60e59d71c2a8d60d1053035294ef995370c43fc8968bba37e.mp4"
+                   },
+                   {
+                       "id":  "G05",
+                       "order":  5,
+                       "status":  "active",
+                       "label":  "大包袱②后半《老赖模型拍醒木》：傲娇炫耀手写承诺书按电子手印→点赞问到账→摊手软甜没银行卡→0.6s死寂死鱼眼+右手啪拍木醒木定性老赖模型→全场爆笑",
+                       "local_path":  "05_samples/G05-MAGI2.5-27s.mp4",
+                       "node_key":  "5418fce7-052a-4b0f-8733-7315f4da434f",
+                       "duration_sec":  27.28,
+                       "width":  1920,
+                       "height":  1080,
+                       "bytes":  21034889,
+                       "sha256":  "f663f975a4e8002597bef2872ac43605738aa08bac053d247069593cc876dd90",
+                       "url":  "https://libtv-res.liblib.art/sd-gen-save-img/genius_playground/video/0062ca37005d429b85c4d6bf0e52c4ce/f663f975a4e8002597bef2872ac43605738aa08bac053d247069593cc876dd90.mp4"
+                   },
+                   {
+                       "id":  "G06",
+                       "order":  6,
+                       "status":  "active",
+                       "label":  "大包袱③前半《忘删总结+百发百中》：年终总结开小会→升职啦/升个鬼→掐客服腔抖出显得很努力一字没删→女伴乐歪眼镜男羞埋围巾→指女伴百发百中→风车摆手急吼翻篇",
+                       "local_path":  "05_samples/G06-MAGI2.5-28s.mp4",
+                       "node_key":  "4802b553-d774-4f5e-a7fa-0f9444753421",
+                       "duration_sec":  28.24,
+                       "width":  1920,
+                       "height":  1080,
+                       "bytes":  20992931,
+                       "sha256":  "789fa39e524555d74e514e694f84a54d039294c75b04f3acccf7e32eebbb2efa",
+                       "url":  "https://libtv-res.liblib.art/sd-gen-save-img/genius_playground/video/0062ca37005d429b85c4d6bf0e52c4ce/789fa39e524555d74e514e694f84a54d039294c75b04f3acccf7e32eebbb2efa.mp4"
+                   },
+                   {
+                       "id":  "G07",
+                       "order":  7,
+                       "status":  "active",
+                       "label":  "大包袱③后半《9块9泄密+冰封拧耳+90°深鞠躬》：声若洪钟背出偷买游戏机→深夜卫生间马桶盖抱盒比嘘→女伴0.3s冰封死亡凝视+右手拧左耳→惨嚎赔对象→撑桌90°深鞠躬免费陪聊→全场最高潮齐呼喔",
+                       "local_path":  "05_samples/G07-MAGI2.5-28s.mp4",
+                       "node_key":  "c4408488-a0cd-4f95-a817-4c62441b1723",
+                       "duration_sec":  28.24,
+                       "width":  1920,
+                       "height":  1080,
+                       "bytes":  21469263,
+                       "sha256":  "3e52b556684b6633fa9510d3056092b40ae46578cf659baedcb5467514ce5cdc",
+                       "url":  "https://libtv-res.liblib.art/sd-gen-save-img/genius_playground/video/0062ca37005d429b85c4d6bf0e52c4ce/3e52b556684b6633fa9510d3056092b40ae46578cf659baedcb5467514ce5cdc.mp4"
+                   },
+                   {
+                       "id":  "G08",
+                       "order":  8,
+                       "status":  "active",
+                       "label":  "终极脆底《亮凳闭环+拔网线+下班睡觉》：播音腔步步高升→全景亮红木凳敬礼升二十公分→随时喊我豆→捂红耳破音尖叫保安拔网线→挥爪盖棺下班睡觉（后接剪映2.8s拔网线彩条）",
+                       "local_path":  "05_samples/G08-MAGI2.5-17s.mp4",
+                       "node_key":  "9c221cc3-f7e9-47bf-a287-b0592f63eda2",
+                       "duration_sec":  17.04,
+                       "width":  1920,
+                       "height":  1080,
+                       "bytes":  12277724,
+                       "sha256":  "17e2779f203c57f2fbfc59b8867af57614022a9afd053722ee135c8085f4651f",
+                       "url":  "https://libtv-res.liblib.art/sd-gen-save-img/genius_playground/video/0062ca37005d429b85c4d6bf0e52c4ce/17e2779f203c57f2fbfc59b8867af57614022a9afd053722ee135c8085f4651f.mp4"
+                   },
+                   {
+                       "id":  "G01_v1_old",
+                       "order":  99,
+                       "status":  "dropped",
+                       "reason":  "开场拍左臂误触发唤醒逻辑不自然，已被语音唤醒修正版 G01 v2 替代，剪映严禁导入",
+                       "local_path":  "05_samples/G01-Exact-AudioRef-MAGI2.5-23s.mp4",
+                       "node_key":  "23320cf7-7d84-42eb-a3ca-7afa4e9ad465",
+                       "duration_sec":  23.12,
+                       "width":  1920,
+                       "height":  1080,
+                       "bytes":  20357461,
+                       "sha256":  "bb816bb9638b786e5e32167bfd4a27b3f90055d3ea36201d16a9dc65957deb18",
+                       "url":  "https://libtv-res.liblib.art/sd-gen-save-img/genius_playground/video/0062ca37005d429b85c4d6bf0e52c4ce/bb816bb9638b786e5e32167bfd4a27b3f90055d3ea36201d16a9dc65957deb18.mp4"
+                   }
+               ],
+    "images":  [
+                   {
+                       "id":  "C01",
+                       "status":  "active",
+                       "local_path":  "05_assets/locked/C01-Doubao-Exact.png",
+                       "node_key":  "07f89064-96eb-446b-a97b-5fc3003fdb53",
+                       "bytes":  3013732,
+                       "sha256":  "34d5f3d16f86abceeb7b525f69217c82a50863be6370dd15b9b4f51a763b38a6",
+                       "url":  "https://libtv-res.liblib.art/sd-gen-save-img/genius_playground/image/0062ca37005d429b85c4d6bf0e52c4ce/1124847323_9cb95608e52c4951b3aa3ff2cda20554.png"
+                   },
+                   {
+                       "id":  "C02",
+                       "status":  "active",
+                       "local_path":  "05_assets/locked/C02-LYY-Exact.png",
+                       "node_key":  "0cc4439e-88b5-4fbd-9e78-46b18be1838e",
+                       "bytes":  1634691,
+                       "sha256":  "aa3f03326099da7247690515a2d6c3309f5af03366d7e2de3be8df6b43c111e4",
+                       "url":  "https://libtv-res.liblib.art/sd-gen-save-img/genius_playground/image/0062ca37005d429b85c4d6bf0e52c4ce/1124847333_85fa5cfbe46049738ccecb9e74a83e1b.png"
+                   },
+                   {
+                       "id":  "C03",
+                       "status":  "active",
+                       "local_path":  "05_assets/locked/C03-眼镜男观众三栏卡.png",
+                       "node_key":  "0419549a-7187-4920-8464-ee4131a13cfe",
+                       "bytes":  5663866,
+                       "sha256":  "2591585f7739774c310997442acf076852eeefb3286cc4aba67414ce251860c4",
+                       "url":  "https://libtv-res.liblib.art/sd-gen-save-img/genius_playground/image/0062ca37005d429b85c4d6bf0e52c4ce/1124811896_b45645128b4d4588b578a7947f1282cf.png"
+                   },
+                   {
+                       "id":  "C04",
+                       "status":  "active",
+                       "local_path":  "05_assets/locked/C04-米色毛衣女伴三栏卡.png",
+                       "node_key":  "873412f9-2ca5-4b20-a316-e3917cf24756",
+                       "bytes":  6267433,
+                       "sha256":  "70145cd7bb08e918500dc486772f8d68d04ac861a84c8976a8ce06fbda9d10b5",
+                       "url":  "https://libtv-res.liblib.art/sd-gen-save-img/genius_playground/image/0062ca37005d429b85c4d6bf0e52c4ce/1124811921_216d241961074145b2bb50cac0f3d8a1.png"
+                   },
+                   {
+                       "id":  "S01",
+                       "status":  "active",
+                       "local_path":  "05_assets/locked/S01-春晚相声主舞台空景.png",
+                       "node_key":  "9ca0d8fc-8a87-4c12-b168-1c7ec9008eb0",
+                       "bytes":  2876153,
+                       "sha256":  "218aa00139184ce9d7d9bdc94fad349e2202b6ecd7254b2807729076683c0fc8",
+                       "url":  "https://libtv-res.liblib.art/sd-gen-save-img/genius_playground/image/0062ca37005d429b85c4d6bf0e52c4ce/1124811833_b74743fb684a4b67ad5754ff84449424.png"
+                   },
+                   {
+                       "id":  "S02",
+                       "status":  "active",
+                       "local_path":  "05_assets/locked/S02-春晚红绒观众席空景.png",
+                       "node_key":  "64f6c629-babc-4048-a578-16aaf2feaac9",
+                       "bytes":  2768933,
+                       "sha256":  "c84b28567ba707639aeaee9d383fdc1b8a8e1fa5bbfc5366e3f2035e6fddbf2a",
+                       "url":  "https://libtv-res.liblib.art/sd-gen-save-img/genius_playground/image/0062ca37005d429b85c4d6bf0e52c4ce/1124811842_682cf64957564964b456facb35143727.png"
+                   },
+                   {
+                       "id":  "P01",
+                       "status":  "active",
+                       "local_path":  "05_assets/locked/P01-红棕色小木凳三视图.png",
+                       "node_key":  "3ff9cc70-af16-4a1a-a5c0-da75989e8438",
+                       "bytes":  1641656,
+                       "sha256":  "82acc7c12808d6e3aaee431e998b1d6eb2b7b0907ab73b7db1ec7dcca66854d6",
+                       "url":  "https://libtv-res.liblib.art/sd-gen-save-img/genius_playground/image/0062ca37005d429b85c4d6bf0e52c4ce/1124812004_5f3ef4eb12994575a3895bfe69e762c8.png"
+                   },
+                   {
+                       "id":  "G01_crowd",
+                       "status":  "active",
+                       "local_path":  "05_assets/locked/G01-春晚观众十人群像.png",
+                       "node_key":  "c769413f-6fa4-4eaf-b534-2371d0ccda6a",
+                       "bytes":  2666787,
+                       "sha256":  "fd53a175aa6a812c715b3cb6789fc3b26638fd58219ade1ade34aa7b908cca5a",
+                       "url":  "https://libtv-res.liblib.art/sd-gen-save-img/genius_playground/image/0062ca37005d429b85c4d6bf0e52c4ce/1124812000_b77499d3edb841cbbee454ff4ec4b416.png"
+                   }
+               ],
+    "audios":  [
+                   {
+                       "id":  "A01",
+                       "status":  "active",
+                       "label":  "豆包原声干音参考（9.72s 零BGM）",
+                       "local_path":  "05_assets/locked/A01-Doubao-Voice.wav",
+                       "node_key":  "8344a82b-811d-440e-a5ae-e93758d7d9b3",
+                       "bytes":  1866284,
+                       "sha256":  "86eb6d3e715c01fc99e3743a9d703be7897db0bad6a84761b4361d35f05eee56",
+                       "url":  "https://libtv-res.liblib.art/upload-images/0062ca37005d429b85c4d6bf0e52c4ce/bf49e8692385ae0d5a8bc7d16581289026184f59.wav"
+                   },
+                   {
+                       "id":  "A02",
+                       "status":  "active",
+                       "label":  "懒羊羊梁颖原声参考（13.36s 极静棚录）",
+                       "local_path":  "05_assets/locked/A02-LYY-Voice.wav",
+                       "node_key":  "33b9d25b-c6c2-4ede-9238-35efd3c56abd",
+                       "bytes":  2565164,
+                       "sha256":  "29671836e1d645a4b73cdc45e58035851016011046061ffc7b2ceb6a135fe187",
+                       "url":  "https://libtv-res.liblib.art/upload-images/0062ca37005d429b85c4d6bf0e52c4ce/28e837974ad630ea3629f3f44bd22fe943caf52e.wav"
+                   }
+               ]
+}
