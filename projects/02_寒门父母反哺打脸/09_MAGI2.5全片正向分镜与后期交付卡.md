@@ -870,3 +870,22 @@
   `#AI创作浪潮计划` `#即梦AI创作者成长计划` *(备选人文赛道：`#用AI打开人文新视界` `#抖音AI创作者大赛`)*
 - **核心赛道与高热共鸣标签（选挂 5–6 个）**：  
   `#ai短片` `#亲情短片` `#不嫌弃父母` `#劳动最光荣` `#寒门孝子` `#戳中泪点的瞬间` `#母子` `#内容由爱生成`
+
+---
+
+## 五、LibTV `MAGI-2.5` 1080P 全片实跑节点与成片登记表（8/8 全部一次过审出片）
+
+- **LibTV 画布直达链接**：https://www.liblib.tv/canvas?spaceId=26196845&projectId=a9e0dedc4baa4c8b88aaa29da7ed8e90
+- **本地成片目录**：`projects/02_寒门父母反哺打脸/09_magi25_videos/`
+- **统一生成规格**：`MAGI-2.5` ｜ `1920×1080 (1080P)` ｜ `16:9` ｜ `mixed2video` 全能参考 ｜ 一次一抽 ｜ 现有 8 张锁定图零改动
+
+| 分镜组 | 实测规格与时长 | LibTV 节点 `nodeKey` | 本地文件名 | LibTV CDN 成片直链 |
+| :---: | :---: | :--- | :--- | :--- |
+| **`G01`** | `1920×1080` · `27.28s` | `2f39b2a1-999e-43e1-8341-04610dc72ce7` | `G01_MAGI2.5_1080P_27s.mp4` | https://libtv-res.liblib.art/sd-gen-save-img/genius_playground/video/0062ca37005d429b85c4d6bf0e52c4ce/3868e584eb0937fc5b29f48ce62e71169f1a117644b90ae92fa0d0136d3b47fa.mp4 |
+| **`G02`** | `1920×1080` · `26.00s` | `e3485a7d-72b7-4c22-8a06-d0017d3576bb` | `G02_MAGI2.5_1080P_26s.mp4` | https://libtv-res.liblib.art/sd-gen-save-img/genius_playground/video/0062ca37005d429b85c4d6bf0e52c4ce/292a0911b5cdad132f6b13c734b59cb605511a4080a53b331f64d0506200b6cf.mp4 |
+| **`G03`** | `1920×1080` · `26.00s` | `285e4b8b-9df3-4256-8a34-3c6453a08259` | `G03_MAGI2.5_1080P_26s.mp4` | https://libtv-res.liblib.art/sd-gen-save-img/genius_playground/video/0062ca37005d429b85c4d6bf0e52c4ce/fc51982f320b35f170c93c10c1ef0e454c839659584b42cbe7a096e7f9a0b764.mp4 |
+| **`G04`** | `1920×1080` · `24.08s` | `2f8bfa83-f7c3-4d92-90a7-615756e87984` | `G04_MAGI2.5_1080P_24s.mp4` | https://libtv-res.liblib.art/sd-gen-save-img/genius_playground/video/0062ca37005d429b85c4d6bf0e52c4ce/4b015d945688ab6a0fe137419160d3ed56009e2388eecd65227b8fb3b6543cc3.mp4 |
+| **`G05`** | `1920×1080` · `28.24s` | `d11649a6-06c1-4382-a222-e4f7bff46d5a` | `G05_MAGI2.5_1080P_28s.mp4` | https://libtv-res.liblib.art/sd-gen-save-img/genius_playground/video/0062ca37005d429b85c4d6bf0e52c4ce/879954a7c5cde394c2bf252b1419df69dd97b3da4032173540b1741ba69d6de0.mp4 |
+| **`G06`** | `1920×1080` · `26.00s` | `dff9672b-8f3b-4f56-8e67-2657fd252cf2` | `G06_MAGI2.5_1080P_26s.mp4` | https://libtv-res.liblib.art/sd-gen-save-img/genius_playground/video/0062ca37005d429b85c4d6bf0e52c4ce/43bc12c8c335a04f26aec799520b876d6145f0bbd5610c8bdf0ff0442607afc1.mp4 |
+| **`G07`** | `1920×1080` · `20.24s` | `1f6ed55c-ab43-466a-a81a-bf3017a389a4` | `G07_MAGI2.5_1080P_20s.mp4` | https://libtv-res.liblib.art/sd-gen-save-img/genius_playground/video/0062ca37005d429b85c4d6bf0e52c4ce/e3ab6ec2f895439ba49c38f28643f4ca5347acc9bb4dc889abf7ab60220e79e6.mp4 |
+| **`G08`** | `1920×1080` · `27.28s` | `1c2723d5-2211-4783-b5ca-9899d2b598ae` | `G08_MAGI2.5_1080P_27s.mp4` | https://libtv-res.liblib.art/sd-gen-save-img/genius_playground/video/0062ca37005d429b85c4d6bf0e52c4ce/8a648ad7d2be066b2985d1280a995bddc06ca9521adb5b2cf4e6716a0aaa17cf.mp4 |
