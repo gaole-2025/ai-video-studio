@@ -11,3 +11,4 @@
 - `[2026-12-31 17:55][WIN/Antigravity]` 完成 4 路 V2 逐秒根因自查 + HappyWan-Prime 34s 跨模型对照（`12_v2_diagnosis/` 与 `12_V2根因自查与三版对照报告.md`），落盘 `media_manifest.json`（含 15 条全对照视频 + 9 张锁定静态图 SHA256 与 CDN 直链）及跨端会诊派单 `handoff/TO_GPT_REVIEW.md`，推送至 GitHub 等待 Mac 端 GPT/Codex 独立第二大脑评审（`FROM_GPT_REVIEW.md`）。
 - `[2026-12-31 18:06][WIN/Antigravity]` 应用户追问，补齐项目 01《最后一口甜》vs 项目 02《蓝腰包》全流程逐工位深度对比档案（`13_项目01与项目02全流程逐工位深度对比.md`）并同步增补进 `handoff/TO_GPT_REVIEW.md` 第 7 题，推送 GitHub 请 GPT 联合诊断“为何 01 惊艳而 02 一般”的跨项目流程根因。
 - [2026-12-31 18:11][MAC/Codex] 完成项目 02 三版成片与提示词独立会诊，写入 handoff/FROM_GPT_REVIEW.md。
+- [2026-12-31 18:26][MAC/Codex] 对照项目 01 五条源片及 V4 复核项目 02 三版成片与提示词，补入 134 秒时间线、31 秒宴席试接表并修订 14 秒 V3 开场词，见 handoff/FROM_GPT_REVIEW.md。
