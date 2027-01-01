@@ -1,0 +1,236 @@
+{
+    "schema_version":  "1.0",
+    "stage":  "FINAL_EDIT_READY",
+    "project_name":  "05_2027羊年春晚热梗_懒羊羊美羊羊",
+    "final_title_working":  "2027羊年联欢相声：明年见",
+    "updated_at":  "2027-01-01T12:46:03+08:00",
+    "updated_by":  "WIN/Antigravity",
+    "libtv_workspace_id":  "26589772",
+    "libtv_project_uuid":  "626f781ee28c46bc985a8e8b3e460524",
+    "video_model":  "MAGI-2.5",
+    "resolution":  "1080P",
+    "aspect_ratio":  "16:9",
+    "native_audio":  true,
+    "final_cut_order":  [
+                            "G01",
+                            "G02",
+                            "G03",
+                            "G04",
+                            "G05",
+                            "G06",
+                            "G07"
+                        ],
+    "dropped_clips":  [
+                          "G05_v1_old",
+                          "G05_v2_old"
+                      ],
+    "total_active_raw_duration_sec":  147.12,
+    "videos":  [
+                   {
+                       "id":  "G01",
+                       "order":  1,
+                       "status":  "active",
+                       "label":  "G01_Opening",
+                       "local_path":  "05_samples/V05-G01-MAGI-1080p-v1.mp4",
+                       "node_key":  "81029430-06ce-480e-9b35-452c3649ddb4",
+                       "duration_sec":  18,
+                       "width":  1920,
+                       "height":  1080,
+                       "bytes":  14625799,
+                       "sha256":  "f30d8d47c6d1faf70cdf2021a41bfd0c5e54ffc2f99bcf100cf6a6efa5901226",
+                       "url":  "https://libtv-res.liblib.art/sd-gen-save-img/genius_playground/video/0062ca37005d429b85c4d6bf0e52c4ce/f30d8d47c6d1faf70cdf2021a41bfd0c5e54ffc2f99bcf100cf6a6efa5901226.mp4"
+                   },
+                   {
+                       "id":  "G02",
+                       "order":  2,
+                       "status":  "active",
+                       "label":  "G02_Hotpot",
+                       "local_path":  "05_samples/V05-G02-MAGI-1080p-v1.mp4",
+                       "node_key":  "1ffe525c-b6e0-48a3-8a67-af9d493f15d9",
+                       "duration_sec":  19.28,
+                       "width":  1920,
+                       "height":  1080,
+                       "bytes":  14056453,
+                       "sha256":  "d0459b33fa962163089870d3dafd0cec3408be4998d4de814f59d8fdfdc899e4",
+                       "url":  "https://libtv-res.liblib.art/sd-gen-save-img/genius_playground/video/0062ca37005d429b85c4d6bf0e52c4ce/d0459b33fa962163089870d3dafd0cec3408be4998d4de814f59d8fdfdc899e4.mp4"
+                   },
+                   {
+                       "id":  "G03",
+                       "order":  3,
+                       "status":  "active",
+                       "label":  "G03_Rankings",
+                       "local_path":  "05_samples/V05-G03-MAGI-1080p-v1.mp4",
+                       "node_key":  "af87634b-a9b1-4cd3-b70e-a8fddb7dd091",
+                       "duration_sec":  21.2,
+                       "width":  1920,
+                       "height":  1080,
+                       "bytes":  15859284,
+                       "sha256":  "4eb6231bf5cfac365be20e97291edde1d5fc16eb2292db62453f121ec6d7141d",
+                       "url":  "https://libtv-res.liblib.art/sd-gen-save-img/genius_playground/video/0062ca37005d429b85c4d6bf0e52c4ce/4eb6231bf5cfac365be20e97291edde1d5fc16eb2292db62453f121ec6d7141d.mp4"
+                   },
+                   {
+                       "id":  "G04",
+                       "order":  4,
+                       "status":  "active",
+                       "label":  "G04_VoiceRedPacket",
+                       "local_path":  "05_samples/V05-G04-MAGI-1080p-v1.mp4",
+                       "node_key":  "bfbefe2f-1c71-4282-8013-317525a46081",
+                       "duration_sec":  18,
+                       "width":  1920,
+                       "height":  1080,
+                       "bytes":  14177638,
+                       "sha256":  "d2169fffa9ca994887901711f5d9de7591577b1e859507dfbdf55f35a11b1b29",
+                       "url":  "https://libtv-res.liblib.art/sd-gen-save-img/genius_playground/video/0062ca37005d429b85c4d6bf0e52c4ce/d2169fffa9ca994887901711f5d9de7591577b1e859507dfbdf55f35a11b1b29.mp4"
+                   },
+                   {
+                       "id":  "G05",
+                       "order":  5,
+                       "status":  "active",
+                       "label":  "G05_LoveYourself_v3",
+                       "local_path":  "05_samples/V05-G05-MAGI-1080p-v3.mp4",
+                       "node_key":  "39b9874d-9f6c-4e15-833e-2d96847c2235",
+                       "duration_sec":  19.28,
+                       "width":  1920,
+                       "height":  1080,
+                       "bytes":  15876523,
+                       "sha256":  "6fab05c277d2d0c0b10b6d12eae468b7136a857310dcebea6dc7bd53fc08fd53",
+                       "url":  "https://libtv-res.liblib.art/sd-gen-save-img/genius_playground/video/0062ca37005d429b85c4d6bf0e52c4ce/6fab05c277d2d0c0b10b6d12eae468b7136a857310dcebea6dc7bd53fc08fd53.mp4"
+                   },
+                   {
+                       "id":  "G06",
+                       "order":  6,
+                       "status":  "active",
+                       "label":  "G06_AIBlessing",
+                       "local_path":  "05_samples/V05-G06-MAGI-1080p-v1.mp4",
+                       "node_key":  "df7a1f23-a25d-429e-ba45-26e9751ecd58",
+                       "duration_sec":  23.12,
+                       "width":  1920,
+                       "height":  1080,
+                       "bytes":  19176709,
+                       "sha256":  "08aac9810aba8b8954526bb0ee3027df8760ed2fd4230557b6654141c8c42e84",
+                       "url":  "https://libtv-res.liblib.art/sd-gen-save-img/genius_playground/video/0062ca37005d429b85c4d6bf0e52c4ce/08aac9810aba8b8954526bb0ee3027df8760ed2fd4230557b6654141c8c42e84.mp4"
+                   },
+                   {
+                       "id":  "G07",
+                       "order":  7,
+                       "status":  "active",
+                       "label":  "G07_SeeYouNextYear",
+                       "local_path":  "05_samples/V05-G07-MAGI-1080p-v1.mp4",
+                       "node_key":  "9751ef39-22d9-4f4c-a85f-1aad88d9a5d7",
+                       "duration_sec":  28.24,
+                       "width":  1920,
+                       "height":  1080,
+                       "bytes":  18109326,
+                       "sha256":  "7cc2b143c26797f1fddca06c06c1eecf052fe4593c810c0fdebc922a66838d47",
+                       "url":  "https://libtv-res.liblib.art/sd-gen-save-img/genius_playground/video/0062ca37005d429b85c4d6bf0e52c4ce/7cc2b143c26797f1fddca06c06c1eecf052fe4593c810c0fdebc922a66838d47.mp4"
+                   },
+                   {
+                       "id":  "G05_v1_old",
+                       "order":  98,
+                       "status":  "dropped",
+                       "label":  "G05_v1_dropped",
+                       "local_path":  "05_samples/V05-G05-MAGI-1080p-v1.mp4",
+                       "node_key":  "6babe0e0-14c1-4fcf-b66f-e3a5c582f84a",
+                       "duration_sec":  19.28,
+                       "width":  1920,
+                       "height":  1080,
+                       "bytes":  13930312,
+                       "sha256":  "03119f79a96b037d7bf5222a24ce96527d7619adfc15d877b33088d9423f298d",
+                       "url":  "https://libtv-res.liblib.art/sd-gen-save-img/genius_playground/video/0062ca37005d429b85c4d6bf0e52c4ce/03119f79a96b037d7bf5222a24ce96527d7619adfc15d877b33088d9423f298d.mp4",
+                       "reason":  "Framing too tight; replaced by G05 v3 wide stage version"
+                   },
+                   {
+                       "id":  "G05_v2_old",
+                       "order":  99,
+                       "status":  "dropped",
+                       "label":  "G05_v2_dropped",
+                       "local_path":  "05_samples/V05-G05-MAGI-1080p-v2.mp4",
+                       "node_key":  "688fece4-655a-4854-96ca-52dad66a7f13",
+                       "duration_sec":  19.28,
+                       "width":  1920,
+                       "height":  1080,
+                       "bytes":  13797022,
+                       "sha256":  "b6af473fd280c63b83ebfa64eda5e7f42041a74ce12f47b323790294b13eaf99",
+                       "url":  "https://libtv-res.liblib.art/sd-gen-save-img/genius_playground/video/0062ca37005d429b85c4d6bf0e52c4ce/b6af473fd280c63b83ebfa64eda5e7f42041a74ce12f47b323790294b13eaf99.mp4",
+                       "reason":  "70-90mm framing too tight; replaced by G05 v3 wide stage version"
+                   }
+               ],
+    "images":  [
+                   {
+                       "id":  "C01",
+                       "status":  "active",
+                       "local_path":  "05_assets/locked/C01-MYY-Exact.png",
+                       "node_key":  "350ba623-be53-44e6-b6bc-bedc0af46df3",
+                       "bytes":  1869089,
+                       "sha256":  "14f03cb7debbb27574505a11340554d5397635edd7dd63844ed33dec0739d25b",
+                       "url":  "https://libtv-res.liblib.art/sd-gen-save-img/genius_playground/image/0062ca37005d429b85c4d6bf0e52c4ce/1125470116_35d055dce79d4c8cb1eb909891111aa2.png"
+                   },
+                   {
+                       "id":  "C02",
+                       "status":  "active",
+                       "local_path":  "05_assets/locked/C02-LYY-Exact.png",
+                       "node_key":  "6470ba09-626e-44f4-a53a-c8d735cbac0e",
+                       "bytes":  1634691,
+                       "sha256":  "aa3f03326099da7247690515a2d6c3309f5af03366d7e2de3be8df6b43c111e4",
+                       "url":  "https://libtv-res.liblib.art/upload-images/0062ca37005d429b85c4d6bf0e52c4ce/1481c17d2ef8c5c2be9dbfe25e7d36102cac68a1.png"
+                   },
+                   {
+                       "id":  "S01",
+                       "status":  "active",
+                       "local_path":  "05_assets/locked/S01-春晚相声主舞台空景.png",
+                       "node_key":  "554b8524-44b7-4134-bfec-ba8fd8c1e457",
+                       "bytes":  2876153,
+                       "sha256":  "218aa00139184ce9d7d9bdc94fad349e2202b6ecd7254b2807729076683c0fc8",
+                       "url":  "https://libtv-res.liblib.art/upload-images/0062ca37005d429b85c4d6bf0e52c4ce/86c7c8c53f0509e4377264d784d666aab05f919e.png"
+                   },
+                   {
+                       "id":  "S01B",
+                       "status":  "active",
+                       "local_path":  "05_assets/locked/S01B-Stage-DimWarm.png",
+                       "node_key":  "d6277923-70f6-4720-a02f-9cddbc0f1284",
+                       "bytes":  2670721,
+                       "sha256":  "0c734d18785f578917d330743900b52bc01356b2747c0d318d9287aa35e4f630",
+                       "url":  "https://libtv-res.liblib.art/sd-gen-save-img/genius_playground/image/0062ca37005d429b85c4d6bf0e52c4ce/1125469549_c0a2939901474c9e9a3608f214a8d090.png"
+                   },
+                   {
+                       "id":  "S02",
+                       "status":  "active",
+                       "local_path":  "05_assets/locked/S02-春晚红绒观众席空景.png",
+                       "node_key":  "f878fc01-43b0-4117-a30d-a732df8b8ef9",
+                       "bytes":  2768933,
+                       "sha256":  "c84b28567ba707639aeaee9d383fdc1b8a8e1fa5bbfc5366e3f2035e6fddbf2a",
+                       "url":  "https://libtv-res.liblib.art/upload-images/0062ca37005d429b85c4d6bf0e52c4ce/7229229275383ca6dabf68acdecb08094c4491fb.png"
+                   },
+                   {
+                       "id":  "G01_crowd",
+                       "status":  "active",
+                       "local_path":  "05_assets/locked/G01-春晚观众十人群像.png",
+                       "node_key":  "f3ddc3c5-e71e-4402-a482-4088d7115cf1",
+                       "bytes":  2666787,
+                       "sha256":  "fd53a175aa6a812c715b3cb6789fc3b26638fd58219ade1ade34aa7b908cca5a",
+                       "url":  "https://libtv-res.liblib.art/upload-images/0062ca37005d429b85c4d6bf0e52c4ce/8c8116547cd9135729cb2b428f25e77352891b22.png"
+                   }
+               ],
+    "audios":  [
+                   {
+                       "id":  "A01",
+                       "status":  "active",
+                       "label":  "MYY Deng Yuting dry voice 11.70s",
+                       "local_path":  "05_assets/locked/A01-MYY-Voice.wav",
+                       "node_key":  "a30f5565-56c6-4e26-acc6-e95e26f6306e",
+                       "bytes":  2246444,
+                       "sha256":  "a860df0dda98899f648f815dfc518e352be3fb53b0e56246492adfb49f9f2725",
+                       "url":  "https://libtv-res.liblib.art/upload-images/0062ca37005d429b85c4d6bf0e52c4ce/ebb51b4ab17072fb92b8eba2652bfdd018d7d3bb.wav"
+                   },
+                   {
+                       "id":  "A02",
+                       "status":  "active",
+                       "label":  "LYY Liang Ying dry voice 13.36s",
+                       "local_path":  "05_assets/locked/A02-LYY-Voice.wav",
+                       "node_key":  "d93bb517-903f-43db-9fdc-f1b1fe2d1080",
+                       "bytes":  2565164,
+                       "sha256":  "29671836e1d645a4b73cdc45e58035851016011046061ffc7b2ceb6a135fe187",
+                       "url":  "https://libtv-res.liblib.art/upload-images/0062ca37005d429b85c4d6bf0e52c4ce/28e837974ad630ea3629f3f44bd22fe943caf52e.wav"
+                   }
+               ]
+}
